@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T06:00:34.498Z",
+  "updatedAt": "2026-11-29T06:30:31.019Z",
   "stocks": [
     {
       "symbol": "PETR4",
@@ -121,24 +121,24 @@
     {
       "name": "Tesouro Selic 2031",
       "rate": 0.11,
-      "unitPrice": 20290.88,
-      "minAmount": 202.9088,
+      "unitPrice": 20299.92,
+      "minAmount": 202.99919999999997,
       "maturity": "2031-03-01",
       "type": "Pós-fixado (Selic + spread)"
     },
     {
       "name": "Tesouro Prefixado com Juros Semestrais 2037",
-      "rate": 14.91,
-      "unitPrice": 800.88,
-      "minAmount": 8.0088,
+      "rate": 14.02,
+      "unitPrice": 838.35,
+      "minAmount": 8.3835,
       "maturity": "2037-01-01",
       "type": "Prefixado (taxa nominal)"
     },
     {
       "name": "Tesouro IPCA+ com Juros Semestrais 2060",
-      "rate": 7.43,
-      "unitPrice": 4057.24,
-      "minAmount": 40.5724,
+      "rate": 6.99,
+      "unitPrice": 4286.92,
+      "minAmount": 42.8692,
       "maturity": "2060-08-15",
       "type": "Híbrido (IPCA + taxa real)"
     }
