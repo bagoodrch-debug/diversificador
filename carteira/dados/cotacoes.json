@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T21:30:31.447Z",
+  "updatedAt": "2026-11-29T22:00:37.610Z",
   "stocks": [
     {
       "symbol": "PETR4",
@@ -56,12 +56,6 @@
       "price": 99.37,
       "changePct": -3.0536585365853615,
       "name": "Apple Inc."
-    },
-    {
-      "symbol": "MSFT34",
-      "price": 114.87,
-      "changePct": -2.652542372881352,
-      "name": "Microsoft Corporation"
     },
     {
       "symbol": "GOGL34",
@@ -144,6 +138,7 @@
     }
   ],
   "errors": [
-    "gold: gold 429"
+    "gold: gold 429",
+    "MSFT34: yahoo MSFT34 401"
   ]
 }
