@@ -1,118 +1,118 @@
 {
-  "updatedAt": "2026-11-30T13:00:46.947Z",
+  "updatedAt": "2026-11-30T13:30:33.238Z",
   "stocks": [
     {
       "symbol": "PETR4",
-      "price": 42.14,
-      "changePct": -2.4311183144246287,
+      "price": 41.45,
+      "changePct": -1.637399145704788,
       "name": "Petróleo Brasileiro S.A. - Petrobras"
     },
     {
       "symbol": "ITUB4",
-      "price": 42.73,
-      "changePct": 0.3994360902255512,
+      "price": 43,
+      "changePct": 0.6318745611982287,
       "name": "Itaú Unibanco Holding S.A."
     },
     {
       "symbol": "VALE3",
-      "price": 57.19,
-      "changePct": -2.6221692491060775,
+      "price": 57.41,
+      "changePct": 0.38468263682461773,
       "name": "Vale S.A."
     },
     {
       "symbol": "WEGE3",
-      "price": 49.87,
-      "changePct": -2.9010903426791317,
+      "price": 50.2,
+      "changePct": 0.66172047323041,
       "name": "WEG S.A."
     },
     {
       "symbol": "BBAS3",
-      "price": 16.9,
-      "changePct": 2.1765417170495733,
+      "price": 16.94,
+      "changePct": 0.23668639053256038,
       "name": "Banco do Brasil S.A."
     },
     {
       "symbol": "BBDC4",
-      "price": 16.07,
-      "changePct": 1.5161086544535705,
+      "price": 16.2,
+      "changePct": 0.8089607965152396,
       "name": "Banco Bradesco S.A."
     },
     {
       "symbol": "ABEV3",
-      "price": 16.26,
-      "changePct": -1.0346926354229955,
+      "price": 16.23,
+      "changePct": -0.18450184501845715,
       "name": "Ambev S.A."
     }
   ],
   "bdrs": [
     {
       "symbol": "IVVB11",
-      "price": 458.01,
-      "changePct": -0.8915240300348397,
+      "price": 461.2,
+      "changePct": 0.6964913429837771,
       "name": "ISHARES S&P 500 CLASSE DE ÍNDICE EM COTAS DE CLASSES DE ÍNDICE IE - RESPONSABILIDADE LIMITADA"
     },
     {
       "symbol": "AAPL34",
-      "price": 99.37,
-      "changePct": -3.0536585365853615,
+      "price": 99.68,
+      "changePct": 0.31196538190601014,
       "name": "Apple Inc."
     },
     {
       "symbol": "MSFT34",
-      "price": 114.87,
-      "changePct": -2.652542372881352,
+      "price": 114.39,
+      "changePct": -0.4178636719770209,
       "name": "Microsoft Corporation"
     },
     {
       "symbol": "GOGL34",
-      "price": 127.33,
-      "changePct": 0,
+      "price": 129.9,
+      "changePct": 2.018377444435724,
       "name": "Alphabet Inc."
     },
     {
       "symbol": "AMZO34",
-      "price": 70.22,
-      "changePct": -0.7771654655927612,
+      "price": 71.62,
+      "changePct": 1.9937339789233917,
       "name": "Amazon.com, Inc."
     }
   ],
   "fiis": [
     {
       "symbol": "HGLG11",
-      "price": 146.3,
-      "changePct": 0.9174311926605591,
+      "price": 146.94,
+      "changePct": 0.4374572795625334,
       "name": "Cshg Logistica - Fundo De Investimento Imobiliario"
     },
     {
       "symbol": "KNRI11",
-      "price": 151.72,
-      "changePct": 1.146666666666666,
+      "price": 152.19,
+      "changePct": 0.3097811758502497,
       "name": "Kinea Renda Imobiliária Fundo de Investimento Imobiliário"
     },
     {
       "symbol": "MXRF11",
-      "price": 8.96,
-      "changePct": 3.107019562715781,
+      "price": 9.03,
+      "changePct": 0.7812499999999832,
       "name": "Maxi Renda Fundo De Investimento Imobiliaro - FII"
     },
     {
       "symbol": "XPML11",
-      "price": 90.25,
-      "changePct": 5.555555555555555,
+      "price": 91.26,
+      "changePct": 1.119113573407208,
       "name": "Xp Malls Fundo Investimentos Imobiliarios"
     },
     {
       "symbol": "VISC11",
-      "price": 102.86,
-      "changePct": 5.5190808370947835,
+      "price": 102.79,
+      "changePct": -0.0680536651759607,
       "name": "Vinci Shopping Centers Fundo Investimento Imobiliario - Fii"
     }
   ],
   "goldEtf": [
     {
       "symbol": "GOLD11",
-      "price": 20.89,
-      "changePct": 0,
+      "price": 21.03,
+      "changePct": 0.6701771182383942,
       "name": "TREND ETF LBMA OURO CLASSE DE ÍNDICE INVESTIMENTO NO EXTERIOR - RESPONSABILIDADE LIMITADA"
     }
   ],
