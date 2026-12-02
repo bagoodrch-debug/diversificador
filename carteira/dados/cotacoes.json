@@ -1,118 +1,118 @@
 {
-  "updatedAt": "2026-12-02T15:00:45.413Z",
+  "updatedAt": "2026-12-02T15:30:37.198Z",
   "stocks": [
     {
       "symbol": "PETR4",
-      "price": 41.79,
-      "changePct": 0,
+      "price": 42.25,
+      "changePct": 1.1007418042593942,
       "name": "Petróleo Brasileiro S.A. - Petrobras"
     },
     {
       "symbol": "ITUB4",
-      "price": 41.54,
-      "changePct": -1.889466225791224,
+      "price": 41.73,
+      "changePct": -1.440717997165816,
       "name": "Itaú Unibanco Holding S.A."
     },
     {
       "symbol": "VALE3",
-      "price": 57.28,
-      "changePct": 0.3328078472587103,
+      "price": 57.42,
+      "changePct": 0.5780346820809218,
       "name": "Vale S.A."
     },
     {
       "symbol": "WEGE3",
-      "price": 49.55,
-      "changePct": 0.08079175924055575,
+      "price": 49.59,
+      "changePct": 0.16158351848112584,
       "name": "WEG S.A."
     },
     {
       "symbol": "BBAS3",
-      "price": 16.5,
-      "changePct": -3.7900874635568433,
+      "price": 16.77,
+      "changePct": -2.2157434402332306,
       "name": "Banco do Brasil S.A."
     },
     {
       "symbol": "BBDC4",
-      "price": 15.04,
-      "changePct": -2.364924079640101,
+      "price": 15.16,
+      "changePct": -1.585920814318074,
       "name": "Banco Bradesco S.A."
     },
     {
       "symbol": "ABEV3",
-      "price": 15.81,
-      "changePct": 0.12666244458518905,
+      "price": 15.82,
+      "changePct": 0.18999366687777797,
       "name": "Ambev S.A."
     }
   ],
   "bdrs": [
     {
       "symbol": "IVVB11",
-      "price": 468.62,
-      "changePct": 0.0897052541648902,
+      "price": 468.61,
+      "changePct": 0.08756941478001389,
       "name": "ISHARES S&P 500 CLASSE DE ÍNDICE EM COTAS DE CLASSES DE ÍNDICE IE - RESPONSABILIDADE LIMITADA"
     },
     {
       "symbol": "AAPL34",
-      "price": 97.9,
-      "changePct": -0.05104645227156422,
+      "price": 98.19,
+      "changePct": 0.245022970903517,
       "name": "Apple Inc."
     },
     {
       "symbol": "MSFT34",
-      "price": 110.28,
-      "changePct": -0.6754931099702783,
+      "price": 110.53,
+      "changePct": -0.4503287399801856,
       "name": "Microsoft Corporation"
     },
     {
       "symbol": "GOGL34",
-      "price": 137.8,
-      "changePct": -1.3812352393902372,
+      "price": 136.54,
+      "changePct": -2.282974307593214,
       "name": "Alphabet Inc."
     },
     {
       "symbol": "AMZO34",
-      "price": 74,
-      "changePct": 1.5089163237311307,
+      "price": 73.71,
+      "changePct": 1.1111111111110947,
       "name": "Amazon.com, Inc."
     }
   ],
   "fiis": [
     {
       "symbol": "HGLG11",
-      "price": 142.94,
-      "changePct": -0.39718486516618584,
+      "price": 143.4,
+      "changePct": -0.07664971082153525,
       "name": "Cshg Logistica - Fundo De Investimento Imobiliario"
     },
     {
       "symbol": "KNRI11",
-      "price": 148.91,
-      "changePct": 0.6624754951666258,
+      "price": 149.3,
+      "changePct": 0.9261137024268266,
       "name": "Kinea Renda Imobiliária Fundo de Investimento Imobiliário"
     },
     {
       "symbol": "MXRF11",
-      "price": 8.79,
-      "changePct": -0.1136363636363814,
+      "price": 8.83,
+      "changePct": 0.3409090909090836,
       "name": "Maxi Renda Fundo De Investimento Imobiliaro - FII"
     },
     {
       "symbol": "XPML11",
-      "price": 89.01,
-      "changePct": -0.3805260212646773,
+      "price": 89.64,
+      "changePct": 0.3245663122551833,
       "name": "Xp Malls Fundo Investimentos Imobiliarios"
     },
     {
       "symbol": "VISC11",
-      "price": 100.52,
-      "changePct": -0.9752733720815773,
+      "price": 100.94,
+      "changePct": -0.5615210324106071,
       "name": "Vinci Shopping Centers Fundo Investimento Imobiliario - Fii"
     }
   ],
   "goldEtf": [
     {
       "symbol": "GOLD11",
-      "price": 21.21,
-      "changePct": 1.5804597701149514,
+      "price": 21.19,
+      "changePct": 1.4846743295019267,
       "name": "TREND ETF LBMA OURO CLASSE DE ÍNDICE INVESTIMENTO NO EXTERIOR - RESPONSABILIDADE LIMITADA"
     }
   ],
