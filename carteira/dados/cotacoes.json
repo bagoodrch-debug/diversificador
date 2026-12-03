@@ -1,118 +1,118 @@
 {
-  "updatedAt": "2026-12-03T17:00:43.014Z",
+  "updatedAt": "2026-12-03T17:30:36.284Z",
   "stocks": [
     {
       "symbol": "PETR4",
-      "price": 41.11,
-      "changePct": -1.6742406122937161,
+      "price": 41,
+      "changePct": -1.937335565654155,
       "name": "Petróleo Brasileiro S.A. - Petrobras"
     },
     {
       "symbol": "ITUB4",
-      "price": 40.86,
-      "changePct": -1.1611030478955102,
+      "price": 40.52,
+      "changePct": -1.9835510401548142,
       "name": "Itaú Unibanco Holding S.A."
     },
     {
       "symbol": "VALE3",
-      "price": 57.55,
-      "changePct": 0.5240174672489033,
+      "price": 57.38,
+      "changePct": 0.2270742358078647,
       "name": "Vale S.A."
     },
     {
       "symbol": "WEGE3",
-      "price": 49.02,
-      "changePct": 0.8019740900678606,
+      "price": 48.87,
+      "changePct": 0.49352251696482596,
       "name": "WEG S.A."
     },
     {
       "symbol": "BBAS3",
-      "price": 16.06,
-      "changePct": -1.5931372549019704,
+      "price": 15.8,
+      "changePct": -3.1862745098039187,
       "name": "Banco do Brasil S.A."
     },
     {
       "symbol": "BBDC4",
-      "price": 14.74,
-      "changePct": -1.2064343163538855,
+      "price": 14.56,
+      "changePct": -2.412868632707771,
       "name": "Banco Bradesco S.A."
     },
     {
       "symbol": "ABEV3",
-      "price": 15.79,
-      "changePct": -0.6918238993710768,
+      "price": 15.78,
+      "changePct": -0.7547169811320817,
       "name": "Ambev S.A."
     }
   ],
   "bdrs": [
     {
       "symbol": "IVVB11",
-      "price": 470.36,
-      "changePct": 0.6117647058823559,
+      "price": 472.87,
+      "changePct": 1.1486631016042792,
       "name": "ISHARES S&P 500 CLASSE DE ÍNDICE EM COTAS DE CLASSES DE ÍNDICE IE - RESPONSABILIDADE LIMITADA"
     },
     {
       "symbol": "AAPL34",
-      "price": 96.94,
-      "changePct": -0.9299948901379628,
+      "price": 97.59,
+      "changePct": -0.26571282575369537,
       "name": "Apple Inc."
     },
     {
       "symbol": "MSFT34",
-      "price": 109.3,
-      "changePct": -1.1307100859339665,
+      "price": 110.42,
+      "changePct": -0.1175938489371284,
       "name": "Microsoft Corporation"
     },
     {
       "symbol": "GOGL34",
-      "price": 136.21,
-      "changePct": 0.4350390797817456,
+      "price": 137.22,
+      "changePct": 1.1797669960182822,
       "name": "Alphabet Inc."
     },
     {
       "symbol": "AMZO34",
-      "price": 72.69,
-      "changePct": -0.4791894852135933,
+      "price": 73.36,
+      "changePct": 0.43811610076669383,
       "name": "Amazon.com, Inc."
     }
   ],
   "fiis": [
     {
       "symbol": "HGLG11",
-      "price": 142.98,
-      "changePct": -0.02796811634737831,
+      "price": 142.36,
+      "changePct": -0.46147391973150365,
       "name": "Cshg Logistica - Fundo De Investimento Imobiliario"
     },
     {
       "symbol": "KNRI11",
-      "price": 149.87,
-      "changePct": 0,
+      "price": 149,
+      "changePct": -0.5805031026890001,
       "name": "Kinea Renda Imobiliária Fundo de Investimento Imobiliário"
     },
     {
       "symbol": "MXRF11",
-      "price": 8.79,
-      "changePct": -0.1136363636363814,
+      "price": 8.8,
+      "changePct": 0,
       "name": "Maxi Renda Fundo De Investimento Imobiliaro - FII"
     },
     {
       "symbol": "XPML11",
-      "price": 89.72,
-      "changePct": -0.20022246941046365,
+      "price": 89.35,
+      "changePct": -0.6117908787541839,
       "name": "Xp Malls Fundo Investimentos Imobiliarios"
     },
     {
       "symbol": "VISC11",
-      "price": 100.63,
-      "changePct": -0.9157148483655049,
+      "price": 99.9,
+      "changePct": -1.634501772351316,
       "name": "Vinci Shopping Centers Fundo Investimento Imobiliario - Fii"
     }
   ],
   "goldEtf": [
     {
       "symbol": "GOLD11",
-      "price": 21.79,
-      "changePct": 2.4447578749412298,
+      "price": 21.91,
+      "changePct": 3.0089327691584415,
       "name": "TREND ETF LBMA OURO CLASSE DE ÍNDICE INVESTIMENTO NO EXTERIOR - RESPONSABILIDADE LIMITADA"
     }
   ],
