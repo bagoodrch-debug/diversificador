@@ -1,118 +1,118 @@
 {
-  "updatedAt": "2026-12-04T15:00:40.413Z",
+  "updatedAt": "2026-12-04T15:30:34.560Z",
   "stocks": [
     {
       "symbol": "PETR4",
-      "price": 41.38,
-      "changePct": -0.024160425223479127,
+      "price": 41.26,
+      "changePct": -0.3140855279052973,
       "name": "Petróleo Brasileiro S.A. - Petrobras"
     },
     {
       "symbol": "ITUB4",
-      "price": 40.95,
-      "changePct": 0.7380073800738112,
+      "price": 40.87,
+      "changePct": 0.5412054120541178,
       "name": "Itaú Unibanco Holding S.A."
     },
     {
       "symbol": "VALE3",
-      "price": 57.99,
-      "changePct": 0.41558441558441905,
+      "price": 58.01,
+      "changePct": 0.45021645021644674,
       "name": "Vale S.A."
     },
     {
       "symbol": "WEGE3",
-      "price": 49.29,
-      "changePct": 0.6945863125638331,
+      "price": 49.11,
+      "changePct": 0.3268641470888592,
       "name": "WEG S.A."
     },
     {
       "symbol": "BBAS3",
-      "price": 15.55,
-      "changePct": -0.5118362124120286,
+      "price": 15.52,
+      "changePct": -0.7037747920665464,
       "name": "Banco do Brasil S.A."
     },
     {
       "symbol": "BBDC4",
-      "price": 14.55,
-      "changePct": 0,
+      "price": 14.5,
+      "changePct": -0.3436426116838536,
       "name": "Banco Bradesco S.A."
     },
     {
       "symbol": "ABEV3",
-      "price": 16.02,
-      "changePct": 0.313087038196612,
+      "price": 16.03,
+      "changePct": 0.3757044458359455,
       "name": "Ambev S.A."
     }
   ],
   "bdrs": [
     {
       "symbol": "IVVB11",
-      "price": 473.58,
-      "changePct": -0.22542926366796445,
+      "price": 472.33,
+      "changePct": -0.4887812072053078,
       "name": "ISHARES S&P 500 CLASSE DE ÍNDICE EM COTAS DE CLASSES DE ÍNDICE IE - RESPONSABILIDADE LIMITADA"
     },
     {
       "symbol": "AAPL34",
-      "price": 99.71,
-      "changePct": 1.744897959183667,
+      "price": 99.41,
+      "changePct": 1.438775510204078,
       "name": "Apple Inc."
     },
     {
       "symbol": "MSFT34",
-      "price": 108.24,
-      "changePct": -1.4925373134328366,
+      "price": 108.36,
+      "changePct": -1.3833272661084786,
       "name": "Microsoft Corporation"
     },
     {
       "symbol": "GOGL34",
-      "price": 138.1,
-      "changePct": 0.1208555149481609,
+      "price": 136.58,
+      "changePct": -0.9811263849991193,
       "name": "Alphabet Inc."
     },
     {
       "symbol": "AMZO34",
-      "price": 73.21,
-      "changePct": -0.31318082788671564,
+      "price": 72.55,
+      "changePct": -1.2118736383442275,
       "name": "Amazon.com, Inc."
     }
   ],
   "fiis": [
     {
       "symbol": "HGLG11",
-      "price": 142.84,
-      "changePct": -0.10490244073012496,
+      "price": 142.65,
+      "changePct": -0.2377788656549433,
       "name": "Cshg Logistica - Fundo De Investimento Imobiliario"
     },
     {
       "symbol": "KNRI11",
-      "price": 149.83,
-      "changePct": 1.572774727137158,
+      "price": 149.38,
+      "changePct": 1.2677106636838213,
       "name": "Kinea Renda Imobiliária Fundo de Investimento Imobiliário"
     },
     {
       "symbol": "MXRF11",
-      "price": 8.81,
-      "changePct": 0.1136363636363612,
+      "price": 8.8,
+      "changePct": 0,
       "name": "Maxi Renda Fundo De Investimento Imobiliaro - FII"
     },
     {
       "symbol": "XPML11",
-      "price": 89.99,
-      "changePct": 1.0442398383112426,
+      "price": 89.73,
+      "changePct": 0.75230181899843,
       "name": "Xp Malls Fundo Investimentos Imobiliarios"
     },
     {
       "symbol": "VISC11",
-      "price": 100.29,
-      "changePct": 1.2008072653885087,
+      "price": 100.21,
+      "changePct": 1.120080726538849,
       "name": "Vinci Shopping Centers Fundo Investimento Imobiliario - Fii"
     }
   ],
   "goldEtf": [
     {
       "symbol": "GOLD11",
-      "price": 22.01,
-      "changePct": 0.2276867030965424,
+      "price": 22.02,
+      "changePct": 0.27322404371584114,
       "name": "TREND ETF LBMA OURO CLASSE DE ÍNDICE INVESTIMENTO NO EXTERIOR - RESPONSABILIDADE LIMITADA"
     }
   ],
