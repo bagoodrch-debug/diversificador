@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:30:33.745Z",
+  "updatedAt": "2026-12-05T03:00:37.410Z",
   "stocks": [
     {
       "symbol": "PETR4",
@@ -66,7 +66,7 @@
     {
       "symbol": "GOGL34",
       "price": 135.88,
-      "changePct": -1.488618049448543,
+      "changePct": -1.4884037902459872,
       "name": "Alphabet Inc."
     },
     {
