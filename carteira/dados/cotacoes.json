@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-08T12:30:34.450Z",
+  "updatedAt": "2026-12-08T13:00:40.447Z",
   "stocks": [
     {
       "symbol": "PETR4",
       "price": 42.18,
-      "changePct": 0.9573958831976987,
+      "changePct": 2.954385690853706,
       "name": "Petróleo Brasileiro S.A. - Petrobras"
     },
     {
