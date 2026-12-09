@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T21:30:32.443Z",
+  "updatedAt": "2026-12-09T22:00:37.656Z",
   "stocks": [
     {
       "symbol": "PETR4",
@@ -47,8 +47,8 @@
   "bdrs": [
     {
       "symbol": "IVVB11",
-      "price": 466.21,
-      "changePct": -0.4654241123849798,
+      "price": 466.2,
+      "changePct": -0.4675590853775695,
       "name": "ISHARES S&P 500 CLASSE DE ÍNDICE EM COTAS DE CLASSES DE ÍNDICE IE - RESPONSABILIDADE LIMITADA"
     },
     {
@@ -111,8 +111,8 @@
   "goldEtf": [
     {
       "symbol": "GOLD11",
-      "price": 22.65,
-      "changePct": 1.4330497089117793,
+      "price": 22.61,
+      "changePct": 1.2539184952978109,
       "name": "TREND ETF LBMA OURO CLASSE DE ÍNDICE INVESTIMENTO NO EXTERIOR - RESPONSABILIDADE LIMITADA"
     }
   ],
