@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:30:38.031Z",
+  "updatedAt": "2026-12-09T13:00:43.813Z",
   "stocks": [
     {
       "symbol": "PETR4",
@@ -10,7 +10,7 @@
     {
       "symbol": "ITUB4",
       "price": 39.14,
-      "changePct": -1.6335762754460883,
+      "changePct": 0,
       "name": "Itaú Unibanco Holding S.A."
     },
     {
@@ -48,7 +48,7 @@
     {
       "symbol": "IVVB11",
       "price": 468.39,
-      "changePct": 0.9461206896551696,
+      "changePct": 0,
       "name": "ISHARES S&P 500 CLASSE DE ÍNDICE EM COTAS DE CLASSES DE ÍNDICE IE - RESPONSABILIDADE LIMITADA"
     },
     {
