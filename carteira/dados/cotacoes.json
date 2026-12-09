@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-09T11:30:32.960Z",
+  "updatedAt": "2026-12-09T12:01:03.536Z",
   "stocks": [
-    {
-      "symbol": "PETR4",
-      "price": 40.59,
-      "changePct": -0.9265406545340847,
-      "name": "Petróleo Brasileiro S.A. - Petrobras"
-    },
-    {
-      "symbol": "ITUB4",
-      "price": 39.14,
-      "changePct": -1.6335762754460883,
-      "name": "Itaú Unibanco Holding S.A."
-    },
     {
       "symbol": "VALE3",
       "price": 58.6,
@@ -144,6 +132,8 @@
     }
   ],
   "errors": [
-    "gold: gold 429"
+    "gold: gold 429",
+    "PETR4: fetch failed",
+    "ITUB4: fetch failed"
   ]
 }
