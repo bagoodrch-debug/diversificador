@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T18:00:37.687Z",
+  "updatedAt": "2026-12-14T18:30:35.372Z",
   "stocks": [
     {
       "symbol": "PETR4",
@@ -9,84 +9,84 @@
     },
     {
       "symbol": "ITUB4",
-      "price": 38.4,
-      "changePct": -1.0309278350515427,
+      "price": 38.36,
+      "changePct": -1.1340206185566952,
       "name": "Itaú Unibanco Holding S.A."
     },
     {
       "symbol": "VALE3",
-      "price": 55.82,
-      "changePct": -3.742024486980516,
+      "price": 55.75,
+      "changePct": -3.862734954302469,
       "name": "Vale S.A."
     },
     {
       "symbol": "WEGE3",
-      "price": 47.84,
-      "changePct": 0.7582139848357341,
+      "price": 47.67,
+      "changePct": 0.40016849199664034,
       "name": "WEG S.A."
     },
     {
       "symbol": "BBAS3",
-      "price": 15.09,
-      "changePct": -1.3725490196078487,
+      "price": 15.05,
+      "changePct": -1.6339869281045754,
       "name": "Banco do Brasil S.A."
     },
     {
       "symbol": "BBDC4",
-      "price": 13.63,
-      "changePct": -1.0167029774872824,
+      "price": 13.61,
+      "changePct": -1.1619462599854766,
       "name": "Banco Bradesco S.A."
     },
     {
       "symbol": "ABEV3",
-      "price": 15.59,
-      "changePct": 0.515796260477112,
+      "price": 15.61,
+      "changePct": 0.6447453255963871,
       "name": "Ambev S.A."
     }
   ],
   "bdrs": [
     {
       "symbol": "IVVB11",
-      "price": 459.05,
-      "changePct": -0.11097571590216532,
+      "price": 459.71,
+      "changePct": 0.03263991644180896,
       "name": "ISHARES S&P 500 CLASSE DE ÍNDICE EM COTAS DE CLASSES DE ÍNDICE IE - RESPONSABILIDADE LIMITADA"
     },
     {
       "symbol": "AAPL34",
-      "price": 96.4,
-      "changePct": -1.5522875816993422,
+      "price": 96.48,
+      "changePct": -1.4705882352941153,
       "name": "Apple Inc."
     },
     {
       "symbol": "MSFT34",
-      "price": 104.32,
-      "changePct": -1.0715979137031861,
+      "price": 104.21,
+      "changePct": -1.1759127548601318,
       "name": "Microsoft Corporation"
     },
     {
       "symbol": "GOGL34",
-      "price": 129.8,
-      "changePct": 0.7372914241366062,
+      "price": 130.1,
+      "changePct": 0.9701202949165697,
       "name": "Alphabet Inc."
     },
     {
       "symbol": "AMZO34",
-      "price": 72.62,
-      "changePct": -0.31571722717912115,
+      "price": 73.12,
+      "changePct": 0.3706245710363902,
       "name": "Amazon.com, Inc."
     }
   ],
   "fiis": [
     {
       "symbol": "HGLG11",
-      "price": 141.1,
-      "changePct": 0.9660107334525898,
+      "price": 140.76,
+      "changePct": 0.722719141323786,
       "name": "Cshg Logistica - Fundo De Investimento Imobiliario"
     },
     {
       "symbol": "KNRI11",
-      "price": 147.38,
-      "changePct": -0.3987294721903112,
+      "price": 147.29,
+      "changePct": -0.45955261201595377,
       "name": "Kinea Renda Imobiliária Fundo de Investimento Imobiliário"
     },
     {
@@ -97,22 +97,22 @@
     },
     {
       "symbol": "XPML11",
-      "price": 86.49,
-      "changePct": 0.27826086956521145,
+      "price": 86.39,
+      "changePct": 0.1623188405797108,
       "name": "Xp Malls Fundo Investimentos Imobiliarios"
     },
     {
       "symbol": "VISC11",
-      "price": 97.98,
-      "changePct": 0.1328564128768622,
+      "price": 97.59,
+      "changePct": -0.26571282575369537,
       "name": "Vinci Shopping Centers Fundo Investimento Imobiliario - Fii"
     }
   ],
   "goldEtf": [
     {
       "symbol": "GOLD11",
-      "price": 21.94,
-      "changePct": -0.94808126410834,
+      "price": 21.96,
+      "changePct": -0.857787810383737,
       "name": "TREND ETF LBMA OURO CLASSE DE ÍNDICE INVESTIMENTO NO EXTERIOR - RESPONSABILIDADE LIMITADA"
     }
   ],
