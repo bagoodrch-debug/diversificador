@@ -1,118 +1,118 @@
 {
-  "updatedAt": "2026-12-16T15:00:45.490Z",
+  "updatedAt": "2026-12-16T15:30:34.980Z",
   "stocks": [
     {
       "symbol": "PETR4",
-      "price": 39.15,
-      "changePct": 0.28176229508196576,
+      "price": 38.94,
+      "changePct": -0.2561475409836102,
       "name": "Petróleo Brasileiro S.A. - Petrobras"
     },
     {
       "symbol": "ITUB4",
-      "price": 37.65,
-      "changePct": 0.10635469290082199,
+      "price": 37.68,
+      "changePct": 0.1861207125764432,
       "name": "Itaú Unibanco Holding S.A."
     },
     {
       "symbol": "VALE3",
-      "price": 55.18,
-      "changePct": -0.03623188405797667,
+      "price": 54.9,
+      "changePct": -0.543478260869573,
       "name": "Vale S.A."
     },
     {
       "symbol": "WEGE3",
-      "price": 46.6,
-      "changePct": 0.1289213579716422,
+      "price": 46.57,
+      "changePct": 0.0644606789858211,
       "name": "WEG S.A."
     },
     {
       "symbol": "BBAS3",
-      "price": 15.08,
-      "changePct": 1.0046885465505717,
+      "price": 15.1,
+      "changePct": 1.1386470194239782,
       "name": "Banco do Brasil S.A."
     },
     {
       "symbol": "BBDC4",
-      "price": 13.7,
-      "changePct": 1.5567086730911717,
+      "price": 13.69,
+      "changePct": 1.48257968865826,
       "name": "Banco Bradesco S.A."
     },
     {
       "symbol": "ABEV3",
-      "price": 15.44,
-      "changePct": -0.8349389852280075,
+      "price": 15.41,
+      "changePct": -1.0276172125883118,
       "name": "Ambev S.A."
     }
   ],
   "bdrs": [
     {
       "symbol": "IVVB11",
-      "price": 451.8,
-      "changePct": 0.2574116811645715,
+      "price": 451.74,
+      "changePct": 0.2440972838629555,
       "name": "ISHARES S&P 500 CLASSE DE ÍNDICE EM COTAS DE CLASSES DE ÍNDICE IE - RESPONSABILIDADE LIMITADA"
     },
     {
       "symbol": "AAPL34",
-      "price": 93.96,
-      "changePct": -0.9592073363550234,
+      "price": 94.13,
+      "changePct": -0.7800147570359535,
       "name": "Apple Inc."
     },
     {
       "symbol": "MSFT34",
-      "price": 101.73,
-      "changePct": 0.11809861234130946,
+      "price": 101.52,
+      "changePct": -0.08857395925598209,
       "name": "Microsoft Corporation"
     },
     {
       "symbol": "GOGL34",
-      "price": 126.04,
-      "changePct": -1.7997662641215335,
+      "price": 126.07,
+      "changePct": -1.776392676275809,
       "name": "Alphabet Inc."
     },
     {
       "symbol": "AMZO34",
-      "price": 71.52,
-      "changePct": -2.241662110442866,
+      "price": 71.56,
+      "changePct": -2.1869874248222994,
       "name": "Amazon.com, Inc."
     }
   ],
   "fiis": [
     {
       "symbol": "HGLG11",
-      "price": 142.53,
-      "changePct": -0.11913104414855466,
+      "price": 144.05,
+      "changePct": 0.9460406447091961,
       "name": "Cshg Logistica - Fundo De Investimento Imobiliario"
     },
     {
       "symbol": "KNRI11",
-      "price": 146.57,
-      "changePct": 0.34917157332602416,
+      "price": 146.47,
+      "changePct": 0.28070655894837504,
       "name": "Kinea Renda Imobiliária Fundo de Investimento Imobiliário"
     },
     {
       "symbol": "MXRF11",
-      "price": 8.4,
-      "changePct": -0.23752969121139636,
+      "price": 8.39,
+      "changePct": -0.35629453681709455,
       "name": "Maxi Renda Fundo De Investimento Imobiliaro - FII"
     },
     {
       "symbol": "XPML11",
-      "price": 85.44,
-      "changePct": -0.16358962374386604,
+      "price": 85.27,
+      "changePct": -0.3622341668614189,
       "name": "Xp Malls Fundo Investimentos Imobiliarios"
     },
     {
       "symbol": "VISC11",
-      "price": 96.46,
-      "changePct": -0.7000205888408553,
+      "price": 96.7,
+      "changePct": -0.452954498661723,
       "name": "Vinci Shopping Centers Fundo Investimento Imobiliario - Fii"
     }
   ],
   "goldEtf": [
     {
       "symbol": "GOLD11",
-      "price": 21.81,
-      "changePct": -1.4905149051490598,
+      "price": 21.71,
+      "changePct": -1.9421860885275506,
       "name": "TREND ETF LBMA OURO CLASSE DE ÍNDICE INVESTIMENTO NO EXTERIOR - RESPONSABILIDADE LIMITADA"
     }
   ],
@@ -121,24 +121,24 @@
     {
       "name": "Tesouro Selic 2031",
       "rate": 0.11,
-      "unitPrice": 20417.59,
-      "minAmount": 204.1759,
+      "unitPrice": 20428.31,
+      "minAmount": 204.28310000000002,
       "maturity": "2031-03-01",
       "type": "Pós-fixado (Selic + spread)"
     },
     {
       "name": "Tesouro Prefixado com Juros Semestrais 2037",
-      "rate": 14.44,
-      "unitPrice": 825.39,
-      "minAmount": 8.2539,
+      "rate": 14.34,
+      "unitPrice": 830.01,
+      "minAmount": 8.3001,
       "maturity": "2037-01-01",
       "type": "Prefixado (taxa nominal)"
     },
     {
       "name": "Tesouro IPCA+ com Juros Semestrais 2060",
-      "rate": 7.2,
-      "unitPrice": 4196.15,
-      "minAmount": 41.961499999999994,
+      "rate": 7.23,
+      "unitPrice": 4182.82,
+      "minAmount": 41.828199999999995,
       "maturity": "2060-08-15",
       "type": "Híbrido (IPCA + taxa real)"
     }
