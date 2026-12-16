@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:30:34.953Z",
+  "updatedAt": "2026-12-16T13:00:37.688Z",
   "stocks": [
     {
       "symbol": "PETR4",
@@ -98,7 +98,7 @@
     {
       "symbol": "XPML11",
       "price": 85.58,
-      "changePct": -0.7192575406032535,
+      "changePct": 0,
       "name": "Xp Malls Fundo Investimentos Imobiliarios"
     },
     {
