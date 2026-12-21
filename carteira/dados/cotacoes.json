@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:30:40.446Z",
+  "updatedAt": "2026-12-21T13:00:47.966Z",
   "stocks": [
     {
       "symbol": "PETR4",
@@ -66,7 +66,7 @@
     {
       "symbol": "GOGL34",
       "price": 133.95,
-      "changePct": 1.5311149852194208,
+      "changePct": 0,
       "name": "Alphabet Inc."
     },
     {
@@ -112,7 +112,7 @@
     {
       "symbol": "GOLD11",
       "price": 21.42,
-      "changePct": -1.3812154696132466,
+      "changePct": 0,
       "name": "TREND ETF LBMA OURO CLASSE DE ÍNDICE INVESTIMENTO NO EXTERIOR - RESPONSABILIDADE LIMITADA"
     }
   ],
