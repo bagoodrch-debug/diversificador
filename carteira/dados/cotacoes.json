@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:30:36.959Z",
+  "updatedAt": "2026-12-21T22:00:45.748Z",
   "stocks": [
     {
       "symbol": "PETR4",
@@ -111,8 +111,8 @@
   "goldEtf": [
     {
       "symbol": "GOLD11",
-      "price": 21.18,
-      "changePct": -1.1204481792717178,
+      "price": 21.14,
+      "changePct": -1.3071895424836655,
       "name": "TREND ETF LBMA OURO CLASSE DE ÍNDICE INVESTIMENTO NO EXTERIOR - RESPONSABILIDADE LIMITADA"
     }
   ],
