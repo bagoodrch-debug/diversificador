@@ -1,118 +1,118 @@
 {
-  "updatedAt": "2026-12-22T21:00:47.002Z",
+  "updatedAt": "2026-12-22T21:30:39.644Z",
   "stocks": [
     {
       "symbol": "PETR4",
-      "price": 40.66,
-      "changePct": 0.32792871930140416,
+      "price": 40.8,
+      "changePct": 0.6733765801155275,
       "name": "Petróleo Brasileiro S.A. - Petrobras"
     },
     {
       "symbol": "ITUB4",
-      "price": 38.72,
-      "changePct": -1.1488383967322002,
+      "price": 38.86,
+      "changePct": -0.7914220066377388,
       "name": "Itaú Unibanco Holding S.A."
     },
     {
       "symbol": "VALE3",
-      "price": 54.81,
-      "changePct": -1.686098654708516,
+      "price": 54.94,
+      "changePct": -1.452914798206282,
       "name": "Vale S.A."
     },
     {
       "symbol": "WEGE3",
-      "price": 46.78,
-      "changePct": -1.805205709487824,
+      "price": 46.93,
+      "changePct": -1.4903442485306484,
       "name": "WEG S.A."
     },
     {
       "symbol": "BBAS3",
-      "price": 14.49,
-      "changePct": -2.947086403215,
+      "price": 14.5,
+      "changePct": -2.8801071667782967,
       "name": "Banco do Brasil S.A."
     },
     {
       "symbol": "BBDC4",
-      "price": 14.03,
-      "changePct": -1.1971830985915488,
+      "price": 14.06,
+      "changePct": -0.9859154929577381,
       "name": "Banco Bradesco S.A."
     },
     {
       "symbol": "ABEV3",
-      "price": 14.93,
-      "changePct": -0.7313829787234005,
+      "price": 14.89,
+      "changePct": -0.9973404255319056,
       "name": "Ambev S.A."
     }
   ],
   "bdrs": [
     {
       "symbol": "IVVB11",
-      "price": 467.5,
-      "changePct": -0.2240956141286973,
+      "price": 467.93,
+      "changePct": -0.1323231245331351,
       "name": "ISHARES S&P 500 CLASSE DE ÍNDICE EM COTAS DE CLASSES DE ÍNDICE IE - RESPONSABILIDADE LIMITADA"
     },
     {
       "symbol": "AAPL34",
-      "price": 96.82,
-      "changePct": -0.13408973697783358,
+      "price": 97.09,
+      "changePct": 0.14440433212996448,
       "name": "Apple Inc."
     },
     {
       "symbol": "MSFT34",
-      "price": 107.94,
-      "changePct": 0.2973425013937866,
+      "price": 108.3,
+      "changePct": 0.6318528154618032,
       "name": "Microsoft Corporation"
     },
     {
       "symbol": "GOGL34",
-      "price": 136.73,
-      "changePct": -0.014625228519203094,
+      "price": 136.8,
+      "changePct": 0.036563071297997345,
       "name": "Alphabet Inc."
     },
     {
       "symbol": "AMZO34",
-      "price": 77.12,
-      "changePct": 1.3403416557161765,
+      "price": 76.92,
+      "changePct": 1.0775295663600624,
       "name": "Amazon.com, Inc."
     }
   ],
   "fiis": [
     {
       "symbol": "HGLG11",
-      "price": 146.82,
-      "changePct": -0.12244897959184137,
+      "price": 146.91,
+      "changePct": -0.061224489795920684,
       "name": "Cshg Logistica - Fundo De Investimento Imobiliario"
     },
     {
       "symbol": "KNRI11",
-      "price": 154.61,
-      "changePct": 0.13601036269430566,
+      "price": 155.2,
+      "changePct": 0.5181347150258957,
       "name": "Kinea Renda Imobiliária Fundo de Investimento Imobiliário"
     },
     {
       "symbol": "MXRF11",
-      "price": 8.63,
-      "changePct": 0.4656577415599642,
+      "price": 8.62,
+      "changePct": 0.34924330616995763,
       "name": "Maxi Renda Fundo De Investimento Imobiliaro - FII"
     },
     {
       "symbol": "XPML11",
-      "price": 87.42,
-      "changePct": -0.45547711227509846,
+      "price": 87.67,
+      "changePct": -0.17080391710315587,
       "name": "Xp Malls Fundo Investimentos Imobiliarios"
     },
     {
       "symbol": "VISC11",
-      "price": 102.36,
-      "changePct": 0.8671659440283754,
+      "price": 102.49,
+      "changePct": 0.9952700039416543,
       "name": "Vinci Shopping Centers Fundo Investimento Imobiliario - Fii"
     }
   ],
   "goldEtf": [
     {
       "symbol": "GOLD11",
-      "price": 21.12,
-      "changePct": -0.09460737937558927,
+      "price": 21.07,
+      "changePct": -0.3311258278145709,
       "name": "TREND ETF LBMA OURO CLASSE DE ÍNDICE INVESTIMENTO NO EXTERIOR - RESPONSABILIDADE LIMITADA"
     }
   ],
