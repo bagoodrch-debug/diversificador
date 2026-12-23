@@ -1,118 +1,118 @@
 {
-  "updatedAt": "2026-12-23T13:00:40.239Z",
+  "updatedAt": "2026-12-23T13:30:48.991Z",
   "stocks": [
     {
       "symbol": "PETR4",
-      "price": 40.8,
-      "changePct": 0.6733765801155275,
+      "price": 40.3,
+      "changePct": -1.2254901960784315,
       "name": "Petróleo Brasileiro S.A. - Petrobras"
     },
     {
       "symbol": "ITUB4",
-      "price": 38.86,
-      "changePct": -0.7914220066377388,
+      "price": 39.02,
+      "changePct": 0.4117344312918263,
       "name": "Itaú Unibanco Holding S.A."
     },
     {
       "symbol": "VALE3",
-      "price": 54.94,
-      "changePct": -1.452914798206282,
+      "price": 54.92,
+      "changePct": -0.03640334910811071,
       "name": "Vale S.A."
     },
     {
       "symbol": "WEGE3",
-      "price": 46.93,
-      "changePct": -1.4903442485306484,
+      "price": 46.74,
+      "changePct": -0.40485829959513686,
       "name": "WEG S.A."
     },
     {
       "symbol": "BBAS3",
-      "price": 14.5,
-      "changePct": 0,
+      "price": 14.59,
+      "changePct": 0.6206896551724128,
       "name": "Banco do Brasil S.A."
     },
     {
       "symbol": "BBDC4",
-      "price": 14.06,
-      "changePct": 0,
+      "price": 14.13,
+      "changePct": 0.4978662873399735,
       "name": "Banco Bradesco S.A."
     },
     {
       "symbol": "ABEV3",
-      "price": 14.89,
-      "changePct": -0.9973404255319056,
+      "price": 14.91,
+      "changePct": 0.1343183344526499,
       "name": "Ambev S.A."
     }
   ],
   "bdrs": [
     {
       "symbol": "IVVB11",
-      "price": 467.93,
-      "changePct": -0.1323231245331351,
+      "price": 468.2,
+      "changePct": 0.05770093817450939,
       "name": "ISHARES S&P 500 CLASSE DE ÍNDICE EM COTAS DE CLASSES DE ÍNDICE IE - RESPONSABILIDADE LIMITADA"
     },
     {
       "symbol": "AAPL34",
-      "price": 97.09,
-      "changePct": 0.14440433212996448,
+      "price": 96.7,
+      "changePct": -0.401689154392832,
       "name": "Apple Inc."
     },
     {
       "symbol": "MSFT34",
-      "price": 108.3,
-      "changePct": 0.6318528154618032,
+      "price": 108.13,
+      "changePct": -0.1569713758079425,
       "name": "Microsoft Corporation"
     },
     {
       "symbol": "GOGL34",
-      "price": 136.8,
-      "changePct": 0.036563071297997345,
+      "price": 137.12,
+      "changePct": 0.23391812865496572,
       "name": "Alphabet Inc."
     },
     {
       "symbol": "AMZO34",
-      "price": 76.92,
-      "changePct": 1.0775295663600624,
+      "price": 77.3,
+      "changePct": 0.4940197607904257,
       "name": "Amazon.com, Inc."
     }
   ],
   "fiis": [
     {
       "symbol": "HGLG11",
-      "price": 146.91,
-      "changePct": -0.061224489795920684,
+      "price": 147.99,
+      "changePct": 0.7351439656932902,
       "name": "Cshg Logistica - Fundo De Investimento Imobiliario"
     },
     {
       "symbol": "KNRI11",
-      "price": 155.2,
-      "changePct": 0.5181347150258957,
+      "price": 155.84,
+      "changePct": 0.4123711340206281,
       "name": "Kinea Renda Imobiliária Fundo de Investimento Imobiliário"
     },
     {
       "symbol": "MXRF11",
-      "price": 8.62,
-      "changePct": 0.34924330616995763,
+      "price": 8.68,
+      "changePct": 0.6960556844547623,
       "name": "Maxi Renda Fundo De Investimento Imobiliaro - FII"
     },
     {
       "symbol": "XPML11",
-      "price": 87.67,
-      "changePct": -0.17080391710315587,
+      "price": 88.49,
+      "changePct": 0.9353256530169878,
       "name": "Xp Malls Fundo Investimentos Imobiliarios"
     },
     {
       "symbol": "VISC11",
-      "price": 102.49,
-      "changePct": 0.9952700039416543,
+      "price": 103.1,
+      "changePct": 0.5951800175626886,
       "name": "Vinci Shopping Centers Fundo Investimento Imobiliario - Fii"
     }
   ],
   "goldEtf": [
     {
       "symbol": "GOLD11",
-      "price": 21.07,
-      "changePct": -0.3311258278145709,
+      "price": 21.06,
+      "changePct": -0.04746084480304491,
       "name": "TREND ETF LBMA OURO CLASSE DE ÍNDICE INVESTIMENTO NO EXTERIOR - RESPONSABILIDADE LIMITADA"
     }
   ],
