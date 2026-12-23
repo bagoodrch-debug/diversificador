@@ -1,118 +1,118 @@
 {
-  "updatedAt": "2026-12-23T14:30:42.156Z",
+  "updatedAt": "2026-12-23T15:00:48.774Z",
   "stocks": [
     {
       "symbol": "PETR4",
-      "price": 40.57,
-      "changePct": -0.5637254901960708,
+      "price": 40.83,
+      "changePct": 0.07352941176470867,
       "name": "Petróleo Brasileiro S.A. - Petrobras"
     },
     {
       "symbol": "ITUB4",
-      "price": 38.91,
-      "changePct": 0.12866700977868542,
+      "price": 38.89,
+      "changePct": 0.07720020586721857,
       "name": "Itaú Unibanco Holding S.A."
     },
     {
       "symbol": "VALE3",
-      "price": 55.14,
-      "changePct": 0.36403349108118466,
+      "price": 55.1,
+      "changePct": 0.29122679286495035,
       "name": "Vale S.A."
     },
     {
       "symbol": "WEGE3",
-      "price": 46.65,
-      "changePct": -0.5966332836138954,
+      "price": 46.63,
+      "changePct": -0.6392499467291651,
       "name": "WEG S.A."
     },
     {
       "symbol": "BBAS3",
-      "price": 14.54,
-      "changePct": 0.27586206896551135,
+      "price": 14.49,
+      "changePct": -0.06896551724137784,
       "name": "Banco do Brasil S.A."
     },
     {
       "symbol": "BBDC4",
-      "price": 14.12,
-      "changePct": 0.42674253200568074,
+      "price": 14.01,
+      "changePct": -0.3556187766714133,
       "name": "Banco Bradesco S.A."
     },
     {
       "symbol": "ABEV3",
-      "price": 14.94,
-      "changePct": 0.3357958361316248,
+      "price": 14.91,
+      "changePct": 0.1343183344526499,
       "name": "Ambev S.A."
     }
   ],
   "bdrs": [
     {
       "symbol": "IVVB11",
-      "price": 468.26,
-      "changePct": 0.07052336887995728,
+      "price": 469.14,
+      "changePct": 0.25858568589318476,
       "name": "ISHARES S&P 500 CLASSE DE ÍNDICE EM COTAS DE CLASSES DE ÍNDICE IE - RESPONSABILIDADE LIMITADA"
     },
     {
       "symbol": "AAPL34",
-      "price": 96.93,
-      "changePct": -0.16479555052013242,
+      "price": 96.87,
+      "changePct": -0.22659388196518576,
       "name": "Apple Inc."
     },
     {
       "symbol": "MSFT34",
-      "price": 108.26,
-      "changePct": -0.036934441366566984,
+      "price": 108.37,
+      "changePct": 0.0646352723915119,
       "name": "Microsoft Corporation"
     },
     {
       "symbol": "GOGL34",
-      "price": 137.03,
-      "changePct": 0.16812865497075274,
+      "price": 136.79,
+      "changePct": -0.0073099415204819634,
       "name": "Alphabet Inc."
     },
     {
       "symbol": "AMZO34",
-      "price": 77.44,
-      "changePct": 0.676027041081638,
+      "price": 77.16,
+      "changePct": 0.3120124804992133,
       "name": "Amazon.com, Inc."
     }
   ],
   "fiis": [
     {
       "symbol": "HGLG11",
-      "price": 147.5,
-      "changePct": 0.4016064257028136,
+      "price": 147.99,
+      "changePct": 0.7351439656932902,
       "name": "Cshg Logistica - Fundo De Investimento Imobiliario"
     },
     {
       "symbol": "KNRI11",
-      "price": 156.91,
-      "changePct": 1.1018041237113454,
+      "price": 157.2,
+      "changePct": 1.288659793814433,
       "name": "Kinea Renda Imobiliária Fundo de Investimento Imobiliário"
     },
     {
       "symbol": "MXRF11",
-      "price": 8.74,
-      "changePct": 1.3921113689095246,
+      "price": 8.75,
+      "changePct": 1.5081206496519812,
       "name": "Maxi Renda Fundo De Investimento Imobiliaro - FII"
     },
     {
       "symbol": "XPML11",
-      "price": 89.35,
-      "changePct": 1.9162769476445678,
+      "price": 89.45,
+      "changePct": 2.0303410516710403,
       "name": "Xp Malls Fundo Investimentos Imobiliarios"
     },
     {
       "symbol": "VISC11",
-      "price": 103.85,
-      "changePct": 1.3269587276807489,
+      "price": 103.88,
+      "changePct": 1.3562298760854723,
       "name": "Vinci Shopping Centers Fundo Investimento Imobiliario - Fii"
     }
   ],
   "goldEtf": [
     {
       "symbol": "GOLD11",
-      "price": 21.05,
-      "changePct": -0.09492168960607296,
+      "price": 21.03,
+      "changePct": -0.18984337921214592,
       "name": "TREND ETF LBMA OURO CLASSE DE ÍNDICE INVESTIMENTO NO EXTERIOR - RESPONSABILIDADE LIMITADA"
     }
   ],
