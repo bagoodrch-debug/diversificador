@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:30:40.285Z",
+  "updatedAt": "2026-12-28T13:00:49.379Z",
   "stocks": [
     {
       "symbol": "PETR4",
@@ -28,13 +28,13 @@
     {
       "symbol": "BBAS3",
       "price": 14.44,
-      "changePct": -0.41379310344827924,
+      "changePct": 0,
       "name": "Banco do Brasil S.A."
     },
     {
       "symbol": "BBDC4",
       "price": 14.22,
-      "changePct": 1.1379800853485074,
+      "changePct": 0,
       "name": "Banco Bradesco S.A."
     },
     {
