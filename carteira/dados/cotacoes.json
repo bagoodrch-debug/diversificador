@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:30:41.303Z",
+  "updatedAt": "2026-12-28T22:00:45.765Z",
   "stocks": [
     {
       "symbol": "PETR4",
@@ -47,8 +47,8 @@
   "bdrs": [
     {
       "symbol": "IVVB11",
-      "price": 476.72,
-      "changePct": 1.3219978746014935,
+      "price": 475.77,
+      "changePct": 1.1200850159404852,
       "name": "ISHARES S&P 500 CLASSE DE ÍNDICE EM COTAS DE CLASSES DE ÍNDICE IE - RESPONSABILIDADE LIMITADA"
     },
     {
