@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:30:39.279Z",
+  "updatedAt": "2026-12-30T13:00:47.996Z",
   "stocks": [
     {
       "symbol": "PETR4",
@@ -22,7 +22,7 @@
     {
       "symbol": "WEGE3",
       "price": 47.29,
-      "changePct": 0.3182011030971544,
+      "changePct": 0,
       "name": "WEG S.A."
     },
     {
@@ -98,13 +98,13 @@
     {
       "symbol": "XPML11",
       "price": 92.35,
-      "changePct": 2.3835920177383496,
+      "changePct": 0,
       "name": "Xp Malls Fundo Investimentos Imobiliarios"
     },
     {
       "symbol": "VISC11",
       "price": 104.48,
-      "changePct": 0.41326285439693117,
+      "changePct": 0,
       "name": "Vinci Shopping Centers Fundo Investimento Imobiliario - Fii"
     }
   ],
